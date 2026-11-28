@@ -15,7 +15,7 @@
 
 Revisa mi portfolio donde verás mi información como desarrollador y poder contactarte directamente conmigo.
 
-🔗 **Mi portfolio:** https://portfolio-rtp-xa.fly.dev/
+🔗 **Mi portfolio:** https://leonardoac12.github.io/mi-portfolio/
 
 ### 🛠️ Tecnologías y Herramientas
 
